@@ -1,0 +1,107 @@
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,300,400&f[]=cabinet-grotesk@900,800,500,100,700,400,300,200&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F8F9FA;
+    color: #2C3338;
+    font-family: 'Satoshi', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+    font-weight: 700;
+    color: #2C3338;
+    font-family: 'Cabinet Grotesk', sans-serif
+}
+
+.navbar {
+    background-color: #F8F9FA;
+    border-bottom: 1px solid rgba(44, 51, 56, 0.1);
+}
+
+span.navbar-toggler-icon {
+	background-color: #2C3338;
+}
+
+.nav-link {
+    color: #2C3338;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    color: #4682B4;
+}
+.missionimage img {
+	height: 300px;
+}
+
+.btn-moss {
+    background-color: #8A9A5B;
+    color: #fff;
+    border: none;
+    font-weight: 600;
+    padding: 12px 24px;
+    transition: all 0.3s ease;
+}
+
+.btn-moss:hover {
+    background-color: #77854e;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.btn-outline-charcoal {
+    border: 2px solid #2C3338;
+    color: #2C3338;
+    font-weight: 600;
+    padding: 10px 24px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-charcoal:hover {
+    background-color: #2C3338;
+    color: #F8F9FA;
+}
+
+.hero-section {
+    padding: 120px 0;
+}
+
+.text-sienna {
+    color: #A0522B;
+}
+
+.text-oasis {
+    color: #4682B4;
+}
+
+.badge-new {
+    background-color: #A0522B;
+    color: white;
+    font-size: 0.75rem;
+    padding: 0.4em 0.6em;
+    border-radius: 4px;
+    margin-left: 8px;
+    vertical-align: middle;
+}
+
+footer {
+	color: #2C3338;
+	font-size: 14px;
+	text-align: center;
+}
+
+footer div.container-fluid {
+	background: #8A9A5B;
+}
+
+/*parchment: #F8F9FA
+charcoal: #2C3338
+moss green: #8A9A5B
+oasis blue: #4682B4
+burnt sienna: #A0522B*/
+
