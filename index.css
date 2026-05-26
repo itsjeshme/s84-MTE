@@ -39,8 +39,49 @@ nav img {
 .nav-link:hover {
     color: #4682B4;
 }
+
+#home .col-lg-8 > span {
+	letter-spacing: 0.8px;
+}
+
+#home h1 {
+	color: #2C3338;
+}
+
+div.carousel-item {
+	align-items: center;
+}
+
+#categories-section > .container-fluid {
+	background-color: #F8F9FA !important;
+}
+
 .missionimage img {
 	height: 300px;
+}
+
+section.container-fluid {
+	background-color: #F8F9FA !important;
+}
+
+#resources ~div.container {
+	vertical-align: middle;
+}
+
+#resources ~div.container img {
+	max-width: 300px;
+}
+
+#about img {
+	max-width: 80vw;
+}
+
+#about h2 {
+	text-align: center;
+}
+
+div#contact img {
+	max-height: 30px;
 }
 
 .btn-moss {

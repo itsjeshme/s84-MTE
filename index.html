@@ -26,7 +26,7 @@
                     <li class="nav-item"><a class="nav-link" href="#featured">Featured</a></li>
                     <li class="nav-item"><a class="nav-link" href="#categories-section">Categories</a></li>
                     <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                    <!-- <li class="nav-item ms-lg-3"><a class="btn btn-outline-charcoal rounded-pill px-4" href="#">Sign In</a></li> -->
+                    <li class="nav-item ms-lg-3"><a class="btn btn-outline-charcoal rounded-pill px-4" href="#">Sign In</a></li>
                 </ul>
             </div>
         </div>
@@ -37,9 +37,10 @@
         <div class="container" id="introduction">
             <div class="row justify-content-center">
                 <div class="col-lg-8">
-                    <span class="text-uppercase tracking-wide fw-bold mb-3 d-block text-oasis" style="letter-spacing: 2px; font-size: 0.85rem;">Music Education Resource Hub</span>
-                    <h1 class="display-3 mb-4">Find your sound.<br>Refine your craft.</h1>
-                    <p class="lead mb-5" style="line-height: 1.8; color: #4a545c;">
+                    <span class="text-uppercase tracking-wide fw-bold mb-3 d-block text-oasis">Music Education Resource Hub</span>
+                    <h1 class="display-3 mb-3">Find your sound.</h1>
+                	<h1 class="display-3 mb-3">Refine your craft.</h1>
+                    <p class="lead mb-5">
                         We’re here to help you find your sound and refine your craft. This is a space built for musicians to learn, experiment, and grow—without the overwhelming jargon.
                     </p>
                     <div class="d-flex justify-content-center gap-3">
@@ -49,98 +50,123 @@
                 </div>
             </div>
         </div>
-        <div class="container" id="featured">
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <span class="text-uppercase tracking-wide fw-bold mb-3 d-block text-oasis" style="letter-spacing: 2px; font-size: 0.85rem;">Music Education Resource Hub</span>
-                    <h1 class="display-3 mb-4">Find your sound.<br>Refine your craft.</h1>
-                    <p class="lead mb-5" style="line-height: 1.8; color: #4a545c;">
-                        We’re here to help you find your sound and refine your craft. This is a space built for musicians to learn, experiment, and grow—without the overwhelming jargon.
-                    </p>
-                    <div class="d-flex justify-content-center gap-3">
-                        <a href="#categories-section" class="btn btn-moss rounded-pill">Start Learning</a>
-                        <a href="#resources" class="btn btn-outline-charcoal rounded-pill">Browse Free Resources</a>
+        <div class="container py-5" id="featured">
+        	<h2 class="mt-5 mb-3">Featured</h2>
+            <div id="carouselExampleControls" class="carousel slide"  data-bs-interval="3000">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img class="d-block w-100" src="./images/feature1.png" alt="Jargon-Free Learning Hub">
+                    </div>
+                    <div class="carousel-item">
+                        <img class="d-block w-100" src="./images/feature2.png" alt="The Sound Lab (Virtual Sandbox)">
+                    </div>
+                    <div class="carousel-item">
+                        <img class="d-block w-100" src="./images/feature3.png" alt="Hybrid Mentorship Booking">
+                    </div>
+                    <div class="carousel-item">
+                        <img class="d-block w-100" src="./images/feature4.png" alt="Peer-to-Peer Feedback Circles">
                     </div>
                 </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
             </div>
         </div>
     </section>
 
 <!-- Categories -->
-    <section id="categories-section" class="py-5">
-    	<h2 class="text-center mb-5">Need an instructor? Here are ways to learn.</h2>
-        <div class="container py-5" id="categories">
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="p-4">
-                        <h4 class="mb-3">Synchronous Online</h4>
-                        <p>Real-time virtual sessions where a teacher and student interact live to learn and practice music together.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4">
-                        <h4 class="mb-3">Face-to-Face</h4>
-                        <p>In-person sessions where a teacher and student interact directly to learn and practice musical skills together.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4">
-                        <h4 class="mb-3">Asynchronous</h4>
-                        <p>Self-paced learning sessions where students study music materials and complete activities on their own time without live instruction.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <h2 class="text-center mb-5" id="resources">Want free resources? Check these out!</h2>
-        <div class="container py-5">
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="p-4">
-                        <h4 class="mb-3"><a href="https://www.studybass.com/">StudyBass</a></h4>
-                        <p>Widely considered the most comprehensive step-by-step curriculum on the internet.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4">
-                        <h4 class="mb-3"><a href="https://www.justinguitar.com/">JustinGuitar</a></h4>
-                        <p>This is the gold standard for free, structured beginner-to-advanced courses.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4">
-                        <h4 class="mb-3"><a href="https://freedrumlessons.com/">FreeDrumsLessons</a></h4>
-                        <p>Accessible, entry-level educational resources designed to teach rhythm, technique, and coordination.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section id="categories-section"> 
+    	<div class="container-fluid py-5">
+	    	<h2 class="text-center mb-2">Modes of Learning</h2>
+	        <div class="container py-5" id="categories">
+	            <div class="row g-4">
+	                <div class="col-md-4">
+	                    <div class="p-4">
+	                        <h4 class="mb-3">Synchronous Online</h4>
+	                        <p>Real-time virtual sessions where a teacher and student interact live to learn and practice music together.</p>
+	                    </div>
+	                </div>
+	                <div class="col-md-4">
+	                    <div class="p-4">
+	                        <h4 class="mb-3">Face-to-Face</h4>
+	                        <p>In-person sessions where a teacher and student interact directly to learn and practice musical skills together.</p>
+	                    </div>
+	                </div>
+	                <div class="col-md-4">
+	                    <div class="p-4">
+	                        <h4 class="mb-3">Asynchronous</h4>
+	                        <p>Self-paced learning sessions where students study music materials and complete activities on their own time without live instruction.</p>
+	                    </div>
+	                </div>
+	            </div>
+	        </div>
+	        <h2 class="text-center mb-2" id="resources">Want free resources? Check these out!</h2>
+	        <div class="container py-5">
+	            <div class="row g-4">
+	                <div class="col-md-4">
+	                    <div class="p-4">
+	                    	<div><img src="https://cdn.studybass.net/images/studybass-fundamentals-one.png" class="mb-3"></div>
+	                        <h4 class="mb-3"><a href="https://www.studybass.com/">StudyBass</a></h4>
+	                        <p>Widely considered the most comprehensive step-by-step curriculum on the internet.</p>
+	                    </div>
+	                </div>
+	                <div class="col-md-4">
+	                    <div class="p-4">
+	                    	<div><img src="https://jtgt-static.b-cdn.net/redesign/2023/home-page/teacher-min.jpeg" class="mb-3"></div>
+	                        <h4 class="mb-3"><a href="https://www.justinguitar.com/">JustinGuitar</a></h4>
+	                        <p>This is the gold standard for free, structured beginner-to-advanced courses.</p>
+	                    </div>
+	                </div>
+	                <div class="col-md-4">
+	                    <div class="p-4">
+	                    	<div><img src="https://drumlessonscom.s3.amazonaws.com/jared.jpg" class="mb-3"></div>
+	                        <h4 class="mb-3"><a href="https://freedrumlessons.com/">FreeDrumsLessons</a></h4>
+	                        <p>Accessible, entry-level educational resources designed to teach rhythm, technique, and coordination.</p>
+	                    </div>
+	                </div>
+	            </div>
+	        </div>
+	    </div>
     </section>
 
 <!-- About -->
-    <section id="about">
-		<div class="container mt-5 gap-1">
+    <section id="about" class="container-fluid my-5">
+    	<h2 class="mb-4">About Us</h2>
+    	<div class="container-fluid text-center" id="hero">
+    		<div class="mb-5"><img src="./images/hero.png"></div>
+    	</div>
+		<div class="container mt-5">
 		    <div class="row" id="mission">
-		      	<div class="col-5">
+<!-- 		      	<div class="col-5">
 		        	<div class="text-center missionimage">
 		          		<img src="./images/missionimage.png">
 		        	</div>
-		      	</div>
-		      	<div class="col-5 gap-1">
-			        <div class="text-start">
-			          	<h3>Our Mission</h3>
-			          	<p class="p-2">We’re here to help you find your sound and refine your craft. This is a space built for musicians to learn, experiment, and grow—without the overwhelming jargon.</p>
+		      	</div> -->
+		      	<div class="col-6 text-align-end">
+			        <div class="text-end">
+			          	<div class="row">
+			          		<h3>Our Mission</h3>
+			          		<p class="p-2 justify-content">To help musicians of all ages and stages find their unique sound. Whether you're learning online or sitting side-by-side with our mentors, we’re here to guide you through every step of your creative journey.</p>
+			          	</div>
 			        </div>
 		      	</div>
-			<div class="row m-5" id="contact">
-		          	<h3>Contact Us</h3>
-		          	<span>2nd Floor Pangarap Building, Barangay Makata, Manlilikha City, Philippines</span>
-		          	<span>+63 945 123 4567</span>
-		          	<span>(02) 123 4567</span>
-		          	<span>thesoundroom@mail.com</span>
-		        </div>
-			</div>
+      			<div class="col-6" id="contact">
+      				<div class="text-start"><h3>Contact Us</h3>
+		      	        <div><img src="./images/pin.png" class="me-2">20th Floor Pangarap Building, Barangay Makata, Manlilikha City, Philippines</div>
+		      	        <div><img src="./images/cellphone.png" class="me-2">+63 945 123 4567</div>
+	      	          	<div><img src="./images/telephone.png" class="me-2">(02) 123 4567</div>
+	      	          	<div><img src="./images/mail.png" class="me-2">thesoundroom@mail.com</div>
+	      	        </div>
+      	        </div>
+      	    </div>
 		</div>
     </section>
+<!-- End of About -->
 
 <!-- Footer -->
 		<footer>
@@ -153,6 +179,7 @@
 			</div>
 		</footer>
 	</main>
+<!-- End of Footer -->
 
 	<!-- bootstrap script -->
 	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
